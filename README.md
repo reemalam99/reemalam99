@@ -18,5 +18,8 @@ I'm a Data Science student with a strong interest in Data Analysis, Data Visuali
 - **Development Platforms:** Visual Studio, Kaggle, Google Colab, Replit
 
 ## Projects
+Explore my selected academic projects in Data Science.
 
-This section will feature selected academic and personal projects as I continue building my portfolio.
+📂 **https://github.com/reemalam99/university-projects**
+
+This collection includes my university coursework, project documentation, and practical applications of data science concepts.
