@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Reem 👋
 
-<!--
-**reemalam99/reemalam99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Data Science student with a strong interest in Data Analysis, Data Visualization, and Artificial Intelligence. I'm also interested in exploring how data and technology can support business decisions and solve real-world problems.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Studying Data Science
+- 📊 Interested in Data Analysis and Data Visualization
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 💼 Interested in the intersection of Data Science and Business
+- 🌱 Continuously learning and developing my technical skills
+
+## Technical Skills
+
+- **Programming:** Python, R, SQL
+- **Data & AI:** Data Analysis, Data Preprocessing, Data Visualization, Machine Learning, AI Agents
+- **Visualization & Analytics Tools:** Tableau, Flourish, Power BI, Microsoft Excel
+- **Development Platforms:** Visual Studio, Kaggle, Google Colab, Replit
+
+## Projects
+
+This section will feature selected academic and personal projects as I continue building my portfolio.
